@@ -25,11 +25,18 @@ export function Contact() {
               pressure — just a useful conversation.
             </p>
             <div className="mt-10 space-y-5 text-sm">
-              <div>
-                <div className="text-background/50">Australia</div>
-                <a href="tel:+61421824010" className="font-display text-xl text-background">
-                  +61 421 824 010
-                </a>
+              <div className="flex flex-wrap items-start gap-x-10 gap-y-3">
+                <div>
+                  <div className="text-background/50">Australia</div>
+                  <a href="tel:+61421824010" className="font-display text-xl text-background">
+                    +61 421 824 010
+                  </a>
+                </div>
+                <div>
+                  <div className="text-background/50">Contact</div>
+                  <div className="font-display text-xl text-background">VINOD ELETE</div>
+                  <div className="text-background/50">Sydney - Hyderabad</div>
+                </div>
               </div>
               <div>
                 <div className="text-background/50">India</div>

@@ -28,7 +28,7 @@ export function Footer() {
                 "Customised Websites",
                 "Customised Applications",
                 "AI Chatbots",
-                "LMS / ALMS",
+                "LMS / AI-LMS",
                 "Digital Media & AI Videos",
               ].map((l) => (
                 <li key={l}>

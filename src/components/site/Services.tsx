@@ -31,7 +31,7 @@ const services = [
   },
   {
     tag: "06",
-    title: "LMS / ALMS Platforms",
+    title: "LMS / AI-LMS Platforms",
     body: "Modern learning management systems for institutions, tutors and training organisations — with smart content tools, analytics and secure, scalable delivery.",
     points: ["Course authoring", "Progress analytics", "Online assessments"],
   },
