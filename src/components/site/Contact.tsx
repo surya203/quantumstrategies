@@ -34,7 +34,7 @@ export function Contact() {
                 </div>
                 <div>
                   <div className="text-background/50">Contact</div>
-                  <div className="font-display text-xl text-background">VINOD ELETE</div>
+                  <div className="font-display text-xl text-background">Dr. VINOD ELETE</div>
                   <div className="text-background/50">Sydney - Hyderabad</div>
                 </div>
               </div>
@@ -47,7 +47,7 @@ export function Contact() {
               <div>
                 <div className="text-background/50">Email</div>
                 <a href="mailto:hello@quantumstrategies.com.au" className="font-display text-xl text-background">
-                  hello@quantumstrategies.com.au
+                  velete@hotmail.com
                 </a>
               </div>
             </div>

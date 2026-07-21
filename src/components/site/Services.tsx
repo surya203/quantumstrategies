@@ -13,7 +13,7 @@ const services = [
   },
   {
     tag: "03",
-    title: "Digital Media & AI Videos",
+    title: "Digital Media Marketing & AI Videos",
     body: "AI-generated brand films, explainer animations and marketing media that help Australian businesses communicate clearly and consistently across every channel.",
     points: ["Brand storytelling", "Promotional campaigns", "Educational content"],
   },
