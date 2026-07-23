@@ -22,7 +22,7 @@ export function About() {
               learning and software solutions that genuinely move the needle.
             </p>
             <p className="mt-5 text-lg leading-relaxed text-muted-foreground">
-              Led by consultant Vinod Elete, our teams in Australia and India
+              Led by consultant Vinod Elete, our team in Australia and India
               bring senior strategic thinking together with disciplined
               engineering. The result is work that looks considered, behaves
               reliably and stands up to the realities of day-to-day operations.

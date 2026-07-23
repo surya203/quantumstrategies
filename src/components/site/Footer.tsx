@@ -28,7 +28,7 @@ export function Footer() {
                 "Customised Websites",
                 "Customised Applications",
                 "AI Chatbots",
-                "LMS / ALMS",
+                "LMS / AI-LMS",
                 "Digital Media & AI Videos",
               ].map((l) => (
                 <li key={l}>
@@ -47,8 +47,13 @@ export function Footer() {
               <li>Australia · +61 421 824 010</li>
               <li>India · +91 99083 75545</li>
               <li>
-                <a href="mailto:hello@quantumstrategies.com.au" className="hover:text-foreground">
-                  hello@quantumstrategies.com.au
+                <a href="mailto:velete@hotmail.com" className="hover:text-foreground">
+                  velete@hotmail.com
+                </a>
+              </li>
+              <li>
+                <a href="mailto:vinodelete@quantumstrategies.com.au" className="hover:text-foreground">
+                  vinodelete@quantumstrategies.com.au
                 </a>
               </li>
             </ul>

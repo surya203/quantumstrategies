@@ -13,7 +13,7 @@ const services = [
   },
   {
     tag: "03",
-    title: "Digital Media & AI Videos",
+    title: "Digital Media Marketing & AI Videos",
     body: "AI-generated brand films, explainer animations and marketing media that help Australian businesses communicate clearly and consistently across every channel.",
     points: ["Brand storytelling", "Promotional campaigns", "Educational content"],
   },
@@ -31,7 +31,7 @@ const services = [
   },
   {
     tag: "06",
-    title: "LMS / ALMS Platforms",
+    title: "LMS / AI-LMS Platforms",
     body: "Modern learning management systems for institutions, tutors and training organisations — with smart content tools, analytics and secure, scalable delivery.",
     points: ["Course authoring", "Progress analytics", "Online assessments"],
   },

@@ -1,6 +1,21 @@
+function CircleLogo({ className }: { className?: string }) {
+  return (
+    <span
+      aria-hidden
+      className={`pointer-events-none absolute z-0 hidden items-center justify-center overflow-hidden rounded-full bg-white p-0.5 shadow-[0_10px_36px_-14px_rgba(15,23,42,0.32)] ring-1 ring-ink/10 lg:flex xl:p-1 ${className ?? ""}`}
+    >
+      <img
+        src="/logo.png"
+        alt=""
+        className="h-[125%] w-[125%] max-w-none select-none object-contain object-center"
+      />
+    </span>
+  );
+}
+
 export function Hero() {
   return (
-    <section id="top" className="relative overflow-hidden pt-36 md:pt-44">
+    <section id="top" className="relative overflow-x-clip pt-36 md:pt-44">
       <div
         aria-hidden
         className="pointer-events-none absolute inset-0 -z-10"
@@ -18,7 +33,9 @@ export function Hero() {
           backgroundSize: "56px 56px",
         }}
       />
-      <div className="container-x">
+      <CircleLogo className="left-5 top-[36%] size-40 -translate-y-1/2 xl:left-10 xl:size-52 2xl:left-14 2xl:size-56" />
+      <CircleLogo className="right-5 top-[36%] size-40 -translate-y-1/2 xl:right-10 xl:size-52 2xl:right-14 2xl:size-56" />
+      <div className="container-x relative z-10">
         <div className="mx-auto max-w-4xl text-center">
           <div className="mx-auto inline-flex items-center gap-2 rounded-full glass px-3.5 py-1.5 text-xs text-foreground/70">
             <span className="h-1.5 w-1.5 rounded-full bg-gold" />
@@ -54,7 +71,7 @@ export function Hero() {
             <span className="hidden h-1 w-1 rounded-full bg-muted-foreground/50 md:inline-block" />
             <span>Healthcare Platforms</span>
             <span className="hidden h-1 w-1 rounded-full bg-muted-foreground/50 md:inline-block" />
-            <span>LMS / ALMS</span>
+            <span>LMS / AI-LMS</span>
             <span className="hidden h-1 w-1 rounded-full bg-muted-foreground/50 md:inline-block" />
             <span>AI Chatbots</span>
           </div>

@@ -1,0 +1,5 @@
+# Keep line endings consistent across Windows, Mac, and Linux
+* text=auto eol=lf
+
+# TanStack Router auto-generated file
+src/routeTree.gen.ts text eol=lf
