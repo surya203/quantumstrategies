@@ -51,6 +51,11 @@ export function Footer() {
                   velete@hotmail.com
                 </a>
               </li>
+              <li>
+                <a href="mailto:vinodelete@quantumstrategies.com.au" className="hover:text-foreground">
+                  vinodelete@quantumstrategies.com.au
+                </a>
+              </li>
             </ul>
           </div>
         </div>

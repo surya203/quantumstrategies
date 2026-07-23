@@ -46,8 +46,14 @@ export function Contact() {
               </div>
               <div>
                 <div className="text-background/50">Email</div>
-                <a href="mailto:hello@quantumstrategies.com.au" className="font-display text-xl text-background">
+                <a href="mailto:velete@hotmail.com" className="block font-display text-xl text-background">
                   velete@hotmail.com
+                </a>
+                <a
+                  href="mailto:vinodelete@quantumstrategies.com.au"
+                  className="mt-1 block font-display text-xl text-background"
+                >
+                  vinodelete@quantumstrategies.com.au
                 </a>
               </div>
             </div>
