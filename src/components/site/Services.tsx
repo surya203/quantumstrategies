@@ -1,8 +1,10 @@
+import { SectionHeader } from "@/components/site/SectionHeader";
+
 const services = [
   {
     tag: "01",
     title: "AI School of Australia",
-    body: "A next-generation, age-appropriate AI education programme that introduces students to artificial intelligence through practical projects, gamified learning and future-focused curriculum.",
+    body: "A next-generation, age-appropriate AI education programme that introduces students to artificial intelligence through practical projects, gamified learning and a future-focused curriculum.",
     points: ["Age-based pathways", "Hands-on AI projects", "Industry-aligned skills"],
   },
   {
@@ -39,25 +41,21 @@ const services = [
 
 export function Services() {
   return (
-    <section id="services" className="py-28 md:py-36">
+    <section className="section-pad">
       <div className="container-x">
-        <div className="flex flex-col items-start justify-between gap-6 md:flex-row md:items-end">
-          <div className="max-w-2xl">
-            <div className="text-xs uppercase tracking-[0.22em] text-accent">
-              What we do
-            </div>
-            <h2 className="mt-4 text-balance text-4xl md:text-5xl">
+        <SectionHeader
+          id="services"
+          title="Services"
+          headline={
+            <>
               A complete digital capability,{" "}
               <span className="italic text-accent">delivered as one team.</span>
-            </h2>
-          </div>
-          <p className="max-w-md text-muted-foreground">
-            Six connected practices, one delivery standard. We design, build and
-            support the systems Australian businesses rely on every day.
-          </p>
-        </div>
+            </>
+          }
+          description="Six connected practices, one delivery standard. We design, build and support the systems Australian businesses rely on every day."
+        />
 
-        <div className="mt-14 grid gap-px overflow-hidden rounded-3xl hairline bg-border md:grid-cols-2 lg:grid-cols-3">
+        <div className="section-gap grid gap-px overflow-hidden rounded-3xl hairline bg-border md:grid-cols-2 lg:grid-cols-3">
           {services.map((s) => (
             <article
               key={s.title}

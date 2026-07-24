@@ -1,3 +1,5 @@
+import { SectionHeader } from "@/components/site/SectionHeader";
+
 const quotes = [
   {
     q: "Quantum took the time to understand how our clinic actually runs before suggesting a single piece of technology. The result is a platform our team genuinely uses.",
@@ -15,18 +17,20 @@ const quotes = [
 
 export function Testimonials() {
   return (
-    <section className="bg-secondary py-28 md:py-36">
+    <section className="section-pad bg-secondary">
       <div className="container-x">
-        <div className="mx-auto max-w-3xl text-center">
-          <div className="text-xs uppercase tracking-[0.22em] text-accent">
-            What clients say
-          </div>
-          <h2 className="mt-4 text-balance text-4xl md:text-5xl">
-            Quiet confidence,{" "}
-            <span className="italic text-accent">spoken plainly.</span>
-          </h2>
-        </div>
-        <div className="mt-14 grid gap-6 md:grid-cols-3">
+        <SectionHeader
+          id="testimonials"
+          align="center"
+          title="Testimonials"
+          headline={
+            <>
+              Quiet confidence,{" "}
+              <span className="italic text-accent">spoken plainly.</span>
+            </>
+          }
+        />
+        <div className="section-gap grid gap-6 md:grid-cols-3">
           {quotes.map((q) => (
             <figure
               key={q.a}

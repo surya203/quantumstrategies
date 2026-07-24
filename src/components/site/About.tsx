@@ -1,17 +1,23 @@
+import { SectionHeader } from "@/components/site/SectionHeader";
+
 export function About() {
   return (
-    <section id="about" className="relative py-28 md:py-36">
+    <section className="section-pad relative">
       <div className="container-x">
-        <div className="grid gap-16 md:grid-cols-12">
+        <div className="grid gap-10 md:grid-cols-12 md:gap-12">
           <div className="md:col-span-5">
-            <div className="text-xs uppercase tracking-[0.22em] text-accent">
-              About Quantum Strategies
-            </div>
-            <h2 className="mt-4 text-balance text-4xl md:text-5xl">
-              A consultancy built around{" "}
-              <span className="italic text-accent">smarter care</span> and
-              measurable outcomes.
-            </h2>
+            <SectionHeader
+              id="about"
+              size="md"
+              title="About"
+              headline={
+                <>
+                  A consultancy built around{" "}
+                  <span className="italic text-accent">smarter care</span> and
+                  measurable outcomes.
+                </>
+              }
+            />
           </div>
           <div className="md:col-span-7">
             <p className="text-lg leading-relaxed text-foreground/85">
@@ -22,7 +28,7 @@ export function About() {
               learning and software solutions that genuinely move the needle.
             </p>
             <p className="mt-5 text-lg leading-relaxed text-muted-foreground">
-              Led by consultant Vinod Elete, our team in Australia and India
+              Led by consultant Dr Vinod Elete, our team in Australia and India
               bring senior strategic thinking together with disciplined
               engineering. The result is work that looks considered, behaves
               reliably and stands up to the realities of day-to-day operations.

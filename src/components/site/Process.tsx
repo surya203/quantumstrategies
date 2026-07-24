@@ -1,3 +1,5 @@
+import { SectionHeader } from "@/components/site/SectionHeader";
+
 const steps = [
   {
     n: "01",
@@ -23,18 +25,20 @@ const steps = [
 
 export function Process() {
   return (
-    <section id="process" className="py-28 md:py-36">
+    <section className="section-pad">
       <div className="container-x">
-        <div className="mx-auto max-w-3xl text-center">
-          <div className="text-xs uppercase tracking-[0.22em] text-accent">
-            How we work
-          </div>
-          <h2 className="mt-4 text-balance text-4xl md:text-5xl">
-            A clear, considered process from{" "}
-            <span className="italic text-accent">first call to launch.</span>
-          </h2>
-        </div>
-        <div className="mt-16 grid gap-6 md:grid-cols-2 lg:grid-cols-4">
+        <SectionHeader
+          id="process"
+          align="center"
+          title="Process"
+          headline={
+            <>
+              A clear, considered process from{" "}
+              <span className="italic text-accent">first call to launch.</span>
+            </>
+          }
+        />
+        <div className="section-gap grid gap-6 md:grid-cols-2 lg:grid-cols-4">
           {steps.map((s) => (
             <div
               key={s.n}

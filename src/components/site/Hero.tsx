@@ -15,7 +15,7 @@ function CircleLogo({ className }: { className?: string }) {
 
 export function Hero() {
   return (
-    <section id="top" className="relative overflow-x-clip pt-36 md:pt-44">
+    <section id="top" className="section-pad-b scroll-mt-site relative overflow-x-clip pt-36 sm:pt-40 md:pt-44">
       <div
         aria-hidden
         className="pointer-events-none absolute inset-0 -z-10"
@@ -41,12 +41,12 @@ export function Hero() {
             <span className="h-1.5 w-1.5 rounded-full bg-gold" />
             Australian-built AI, automation & digital platforms
           </div>
-          <h1 className="mt-7 text-balance font-display text-5xl leading-[1.02] md:text-7xl">
+          <h1 className="mt-7 text-balance font-display text-4xl leading-[1.08] sm:text-5xl md:text-6xl lg:text-7xl lg:leading-[1.02]">
             Smarter systems.{" "}
             <span className="italic text-accent">Stronger outcomes</span> for
             modern Australian businesses.
           </h1>
-          <p className="mx-auto mt-7 max-w-2xl text-balance text-lg text-muted-foreground">
+          <p className="mx-auto mt-6 max-w-2xl text-balance text-base text-muted-foreground sm:mt-7 sm:text-lg">
             Quantum Strategies designs and delivers tailored AI, learning
             platforms, applications and digital experiences — engineered for
             healthcare, education and growing enterprises across Australia.
@@ -77,7 +77,7 @@ export function Hero() {
           </div>
         </div>
 
-        <div className="relative mx-auto mt-20 max-w-6xl">
+        <div className="relative mx-auto mt-14 max-w-6xl md:mt-16">
           <div className="grid gap-4 md:grid-cols-4">
             {[
               { k: "12+", v: "Years building digital products" },

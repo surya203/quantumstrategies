@@ -1,3 +1,5 @@
+import { SectionHeader } from "@/components/site/SectionHeader";
+
 const cases = [
   {
     sector: "Healthcare",
@@ -21,24 +23,20 @@ const cases = [
 
 export function CaseStudies() {
   return (
-    <section className="py-28 md:py-36">
+    <section className="section-pad">
       <div className="container-x">
-        <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
-          <div className="max-w-2xl">
-            <div className="text-xs uppercase tracking-[0.22em] text-accent">
-              Selected work
-            </div>
-            <h2 className="mt-4 text-balance text-4xl md:text-5xl">
+        <SectionHeader
+          id="work"
+          title="Selected work"
+          headline={
+            <>
               Real platforms,{" "}
               <span className="italic text-accent">running every day.</span>
-            </h2>
-          </div>
-          <p className="max-w-md text-muted-foreground">
-            A snapshot of recent engagements across the sectors we work in.
-            Detailed case studies are available on request.
-          </p>
-        </div>
-        <div className="mt-14 grid gap-6 lg:grid-cols-3">
+            </>
+          }
+          description="A snapshot of recent engagements across the sectors we work in. Detailed case studies are available on request."
+        />
+        <div className="section-gap grid gap-6 lg:grid-cols-3">
           {cases.map((c) => (
             <article
               key={c.title}
@@ -56,12 +54,15 @@ export function CaseStudies() {
               <p className="mt-3 flex-1 text-sm leading-relaxed text-muted-foreground">
                 {c.body}
               </p>
-              <div className="mt-6 flex items-center gap-2 text-sm text-accent">
-                Read the engagement note
+              <a
+                href="#contact"
+                className="mt-6 inline-flex items-center gap-2 text-sm text-accent transition-colors hover:text-ink"
+              >
+                Request the engagement note
                 <span className="transition-transform group-hover:translate-x-1">
                   →
                 </span>
-              </div>
+              </a>
             </article>
           ))}
         </div>

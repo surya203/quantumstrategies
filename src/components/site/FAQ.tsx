@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { SectionHeader } from "@/components/site/SectionHeader";
 
 const faqs = [
   {
@@ -7,7 +8,7 @@ const faqs = [
   },
   {
     q: "What size of business do you typically work with?",
-    a: "We work with established small and mid-sized organisations, growing enterprises, and institutions in healthcare and education. Engagements typically begin with a defined platform or programme rather than a once-off task.",
+    a: "We work with established small and medium-sized organisations, growing enterprises, and institutions in healthcare and education. Engagements typically begin with a defined platform or programme rather than a one-off task.",
   },
   {
     q: "How are projects priced?",
@@ -30,17 +31,21 @@ const faqs = [
 export function FAQ() {
   const [open, setOpen] = useState<number | null>(0);
   return (
-    <section className="py-28 md:py-36">
+    <section className="section-pad">
       <div className="container-x">
-        <div className="grid gap-12 md:grid-cols-12">
+        <div className="grid gap-10 md:grid-cols-12 md:gap-12">
           <div className="md:col-span-4">
-            <div className="text-xs uppercase tracking-[0.22em] text-accent">
-              Frequently asked
-            </div>
-            <h2 className="mt-4 text-balance text-4xl md:text-5xl">
-              Sensible answers,{" "}
-              <span className="italic text-accent">without the jargon.</span>
-            </h2>
+            <SectionHeader
+              id="faq"
+              size="md"
+              title="FAQ"
+              headline={
+                <>
+                  Sensible answers,{" "}
+                  <span className="italic text-accent">without the jargon.</span>
+                </>
+              }
+            />
           </div>
           <div className="md:col-span-8">
             <div className="divide-y hairline rounded-3xl bg-background">
@@ -50,10 +55,10 @@ export function FAQ() {
                   <button
                     key={f.q}
                     onClick={() => setOpen(isOpen ? null : i)}
-                    className="block w-full px-7 py-6 text-left transition-colors hover:bg-secondary/60"
+                    className="block w-full px-4 py-5 text-left transition-colors hover:bg-secondary/60 sm:px-7 sm:py-6"
                   >
-                    <div className="flex items-center justify-between gap-6">
-                      <span className="font-display text-lg text-ink">
+                    <div className="flex items-start justify-between gap-3 sm:items-center sm:gap-6">
+                      <span className="font-display text-base text-ink sm:text-lg">
                         {f.q}
                       </span>
                       <span

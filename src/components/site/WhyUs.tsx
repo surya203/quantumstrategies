@@ -1,3 +1,5 @@
+import { SectionHeader } from "@/components/site/SectionHeader";
+
 const reasons = [
   {
     t: "Genuine Australian partnership",
@@ -27,22 +29,25 @@ const reasons = [
 
 export function WhyUs() {
   return (
-    <section className="relative overflow-hidden bg-sand py-28 md:py-36">
+    <section className="section-pad relative overflow-hidden bg-sand">
       <div
         aria-hidden
         className="pointer-events-none absolute -right-32 -top-32 h-96 w-96 rounded-full opacity-40 blur-3xl"
         style={{ background: "color-mix(in oklab, var(--gold) 60%, transparent)" }}
       />
       <div className="container-x relative">
-        <div className="grid gap-12 md:grid-cols-12">
+        <div className="grid gap-10 md:grid-cols-12 md:gap-12">
           <div className="md:col-span-4">
-            <div className="text-xs uppercase tracking-[0.22em] text-accent">
-              Why Quantum Strategies
-            </div>
-            <h2 className="mt-4 text-balance text-4xl md:text-5xl">
-              Six reasons clients{" "}
-              <span className="italic text-accent">stay with us.</span>
-            </h2>
+            <SectionHeader
+              size="md"
+              title="Why us"
+              headline={
+                <>
+                  Six reasons clients{" "}
+                  <span className="italic text-accent">stay with us.</span>
+                </>
+              }
+            />
             <p className="mt-6 text-muted-foreground">
               We are not the cheapest agency you'll speak with — we are
               consistently the one clients keep working with, year after year.
